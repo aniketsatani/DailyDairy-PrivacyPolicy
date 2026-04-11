@@ -64,7 +64,7 @@ border-radius:10px;
 margin-bottom:18px;
 box-shadow:0 4px 12px rgba(0,0,0,0.08);
 transition:0.3s;
-overflow:hidden; /* IMPORTANT FIX */
+overflow:hidden;
 }
 
 .card:hover{
@@ -83,18 +83,17 @@ font-size:20px;
 
 p{
 margin-bottom:10px;
-word-wrap: break-word;
-overflow-wrap: break-word;
+overflow-wrap:anywhere;
 }
 
-/* Links FIX */
+/* Links (FINAL FIX) */
 
 a{
 color:#57B9FF;
 text-decoration:none;
-word-break: break-all;
-display:inline-block;
-max-width:100%;
+word-break: break-word;
+overflow-wrap: anywhere;
+display:inline;
 }
 
 a:hover{
@@ -179,7 +178,7 @@ This data is collected and processed by Google. We do not control or store this 
 Learn more about how Google uses data:
 <br>
 <a href="https://policies.google.com/technologies/ads" target="_blank">
-View Google Ads Policy
+https://policies.google.com/technologies/ads
 </a>
 </p>
 
