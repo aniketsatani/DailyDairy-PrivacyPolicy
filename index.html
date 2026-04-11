@@ -29,11 +29,11 @@ line-height:1.7;
 background:#57B9FF;
 color:white;
 text-align:center;
-padding:60px 20px;
+padding:50px 20px;
 }
 
 .header h1{
-font-size:36px;
+font-size:32px;
 font-weight:700;
 }
 
@@ -42,55 +42,59 @@ font-weight:700;
 .container{
 max-width:900px;
 margin:auto;
-padding:30px 20px;
+padding:25px 15px;
 }
 
 /* Intro */
 
 .intro{
 background:white;
-padding:25px;
+padding:20px;
 border-radius:10px;
-margin-bottom:25px;
-box-shadow:0 3px 12px rgba(0,0,0,0.08);
+margin-bottom:20px;
+box-shadow:0 3px 10px rgba(0,0,0,0.08);
 }
 
 /* Card Section */
 
 .card{
 background:white;
-padding:25px;
+padding:20px;
 border-radius:10px;
-margin-bottom:20px;
-box-shadow:0 4px 15px rgba(0,0,0,0.08);
+margin-bottom:18px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
 transition:0.3s;
+overflow:hidden; /* IMPORTANT FIX */
 }
 
 .card:hover{
-transform:translateY(-4px);
+transform:translateY(-3px);
 }
 
 /* Headings */
 
 h2{
 color:#57B9FF;
-margin-bottom:10px;
-font-size:22px;
+margin-bottom:8px;
+font-size:20px;
 }
 
 /* Text */
 
 p{
-margin-bottom:12px;
+margin-bottom:10px;
+word-wrap: break-word;
+overflow-wrap: break-word;
 }
 
-/* Links (FIXED for mobile) */
+/* Links FIX */
 
 a{
 color:#57B9FF;
 text-decoration:none;
-word-break: break-word;
-overflow-wrap: break-word;
+word-break: break-all;
+display:inline-block;
+max-width:100%;
 }
 
 a:hover{
@@ -101,9 +105,9 @@ text-decoration:underline;
 
 .footer{
 text-align:center;
-margin-top:40px;
+margin-top:30px;
 color:#777;
-font-size:14px;
+font-size:13px;
 }
 
 </style>
